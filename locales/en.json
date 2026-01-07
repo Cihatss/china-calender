@@ -1,0 +1,43 @@
+{
+  "app_title": "Gender Prediction",
+  "start_prediction": "Start Prediction",
+  "mother_dob": "Mother's Date of Birth",
+  "conception_date": "Conception Date",
+  "last_period": "Last Period",
+  "select_date": "Select Date",
+  "input_title_1": "Predict Your",
+  "input_title_2": "Baby's Gender",
+  "input_desc": "Enter your dates below to use the traditional chart based on the ancient Chinese Lunar Calendar.",
+  "input_info_lunar": "We will convert this to Lunar age automatically.",
+  "reveal_prediction": "Reveal Prediction",
+  "prediction_result": "Prediction Result",
+  "lunar_calendar_says": "LUNAR CALENDAR SAYS",
+  "result_girl": "It's a Girl!",
+  "result_boy": "It's a Boy!",
+  "match_rate": "Match",
+  "disclaimer_title": "Disclaimer",
+  "disclaimer_text": "Please note: This prediction is based on the traditional Chinese Lunar Calendar. It is for entertainment purposes only and is not medical advice.",
+  "try_again": "Try Again",
+  "how_it_works": "How it Works",
+  "read_more": "Read full history & method",
+  "lunar_chart_desc": "Based on the ancient Qing Palace gender chart buried more than 700 years ago...",
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "picker_titles": {
+    "select_year": "Select Year",
+    "select_month": "Select Month",
+    "select_day": "Select Day"
+  }
+}

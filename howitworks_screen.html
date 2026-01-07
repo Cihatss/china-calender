@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chinese Gender Prediction - Info</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f4d125",
+              "background-light": "#f8f8f5",
+              "background-dark": "#221f10",
+              "surface-dark": "#2d2a1a", // Slightly lighter than bg-dark for cards
+              "surface-light": "#ffffff",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem", 
+              "lg": "0.5rem", 
+              "xl": "0.75rem", 
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom scrollbar hiding for clean mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Accordion animation */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        
+        /* Smooth rotation for chevron */
+        details[open] summary .chevron-icon {
+            transform: rotate(180deg);
+        }
+        .chevron-icon {
+            transition: transform 0.2s ease-in-out;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased overflow-x-hidden min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-200 dark:border-white/5 backdrop-blur-md bg-opacity-90 dark:bg-opacity-90">
+<button class="text-gray-900 dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">How it Works</h2>
+</div>
+<main class="flex-1 flex flex-col w-full max-w-md mx-auto">
+<!-- Hero Section with stylized image -->
+<div class="flex w-full p-4 justify-center">
+<div class="w-full gap-1 overflow-hidden bg-surface-light dark:bg-surface-dark shadow-sm dark:shadow-none aspect-[16/9] rounded-xl flex relative">
+<!-- Decorative overlay gradient -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent z-10 pointer-events-none"></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-auto rounded-none flex-1 opacity-90" data-alt="Ancient Chinese scroll texture with golden dragons and lunar calendar symbols" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDAQ6RxvzeOHIqyO_X_T_rcn7Byxc0gyQMlJYg6oe0kAMr8wnhR22ZbXzuZvVBlcKoesIa--gLbDcC4PUygS8HZNO6HPcQDkBts9NXQl-JSIGWKYsrrFcCyjUxFQTNymzZsjl4BPmmKjEjUmhxvaK7bwDnyVPXHKtLTYqIULcojt_p1c9bEbIJThY7oEdQUUQ9llK7gVF1Hr8igoFPsdeqTQDy5h7APVgt6IRq9Lhx0TOaYNmmufgrzDksqgv-a-J_OTP-knC_fnFg");'>
+</div>
+</div>
+</div>
+<!-- Intro Text -->
+<div class="px-6 py-4 text-center">
+<h1 class="text-primary tracking-tight text-[28px] font-bold leading-tight pb-3">The Lunar Chart</h1>
+<p class="text-gray-600 dark:text-gray-300 text-base font-normal leading-relaxed">
+                Based on the ancient Qing Palace gender chart buried in a tomb near Beijing over 700 years ago. It combines astronomy, geography, and time to predict outcomes.
+            </p>
+</div>
+<!-- Accordions / FAQ -->
+<div class="flex flex-col p-4 gap-4">
+<!-- FAQ Item 1 -->
+<details class="flex flex-col rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/5 overflow-hidden shadow-sm group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-semibold leading-normal">How accurate is this?</p>
+</div>
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 chevron-icon">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<div class="h-px w-full bg-gray-100 dark:bg-white/10 mb-3"></div>
+<p class="text-gray-600 dark:text-[#cbc190] text-sm font-normal leading-relaxed">
+                        While strictly for entertainment, many claim it is up to 90% accurate based on correct lunar age calculation. It has been used for centuries in royal families.
+                    </p>
+</div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="flex flex-col rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/5 overflow-hidden shadow-sm group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-semibold leading-normal">What is Lunar Age?</p>
+</div>
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 chevron-icon">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<div class="h-px w-full bg-gray-100 dark:bg-white/10 mb-3"></div>
+<p class="text-gray-600 dark:text-[#cbc190] text-sm font-normal leading-relaxed">
+                        In traditional Chinese culture, you are considered 1 year old when born. Our app calculates this automatically based on your Gregorian birth date.
+                    </p>
+</div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="flex flex-col rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/5 overflow-hidden shadow-sm group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-[18px]">history_edu</span>
+</div>
+<p class="text-gray-900 dark:text-white text-base font-semibold leading-normal">Where was it found?</p>
+</div>
+<span class="material-symbols-outlined text-gray-500 dark:text-gray-400 chevron-icon">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<div class="h-px w-full bg-gray-100 dark:bg-white/10 mb-3"></div>
+<p class="text-gray-600 dark:text-[#cbc190] text-sm font-normal leading-relaxed">
+                        The original chart was allegedly discovered in a royal tomb near Beijing and is currently kept at the Institute of Science in Beijing.
+                    </p>
+</div>
+</details>
+</div>
+<!-- Learn More CTA -->
+<div class="mt-auto p-4 pb-8">
+<button class="w-full group flex items-center justify-between bg-surface-dark dark:bg-white border border-gray-200 dark:border-transparent p-4 rounded-xl shadow-md active:scale-[0.98] transition-all">
+<div class="flex flex-col items-start">
+<span class="text-white dark:text-black font-bold text-base">Want to learn more?</span>
+<span class="text-gray-400 dark:text-gray-600 text-sm">Read the full history &amp; method</span>
+</div>
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-black group-hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</button>
+</div>
+<!-- Spacer for bottom safe area -->
+<div class="h-5 bg-transparent"></div>
+</main>
+</body></html>

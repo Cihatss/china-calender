@@ -1,0 +1,43 @@
+{
+  "app_title": "Cinsiyet Tahmini",
+  "start_prediction": "Tahmine Başla",
+  "mother_dob": "Anne Doğum Tarihi",
+  "conception_date": "Hamilelik Tarihi",
+  "last_period": "Son Adet",
+  "select_date": "Tarih Seç",
+  "input_title_1": "Bebeğinizin",
+  "input_title_2": "Cinsiyetini Tahmin Edin",
+  "input_desc": "Antik Çin Ay Takvimine dayanan geleneksel tabloyu kullanmak için tarihleri girin.",
+  "input_info_lunar": "Bu tarihi otomatik olarak Ay yaşına çevireceğiz.",
+  "reveal_prediction": "Tahmini Göster",
+  "prediction_result": "Tahmin Sonucu",
+  "lunar_calendar_says": "AY TAKVİMİNE GÖRE",
+  "result_girl": "Kız Olacak!",
+  "result_boy": "Erkek Olacak!",
+  "match_rate": "Uyum",
+  "disclaimer_title": "Yasal Uyarı",
+  "disclaimer_text": "Bu tahmin geleneksel Çin Ay Takvimine dayanmaktadır. Sadece eğlence amaçlıdır, tıbbi tavsiye niteliği taşımaz.",
+  "try_again": "Tekrar Dene",
+  "how_it_works": "Nasıl Çalışır",
+  "read_more": "Tüm tarihçeyi ve yöntemi oku",
+  "lunar_chart_desc": "700 yıl önce Pekin yakınlarında bir mezarda bulunan antik Qing Sarayı cinsiyet tablosuna dayanır...",
+  "months": [
+    "Ocak",
+    "Şubat",
+    "Mart",
+    "Nisan",
+    "Mayıs",
+    "Haziran",
+    "Temmuz",
+    "Ağustos",
+    "Eylül",
+    "Ekim",
+    "Kasım",
+    "Aralık"
+  ],
+  "picker_titles": {
+    "select_year": "Yıl Seç",
+    "select_month": "Ay Seç",
+    "select_day": "Gün Seç"
+  }
+}

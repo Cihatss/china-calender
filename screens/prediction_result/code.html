@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prediction Result</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                "primary": "#f4d125",
+                "background-light": "#f8f8f5",
+                "background-dark": "#221f10",
+                },
+                fontFamily: {
+                "display": ["Plus Jakarta Sans", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white font-display antialiased selection:bg-primary selection:text-background-dark">
+<div class="relative flex flex-col min-h-screen w-full overflow-hidden max-w-md mx-auto shadow-2xl">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-4 py-3 bg-background-light dark:bg-background-dark z-10">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[#111418] dark:text-white" style="font-size: 24px;">arrow_back_ios_new</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-tight text-[#111418] dark:text-white">Prediction Result</h2>
+<div class="w-10 h-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content Scrollable Area -->
+<main class="flex-1 flex flex-col px-4 pt-2 pb-6 overflow-y-auto no-scrollbar">
+<!-- Headline -->
+<div class="flex flex-col items-center justify-center py-4 animate-fade-in-up">
+<span class="text-primary text-sm font-bold uppercase tracking-wider mb-2">Lunar Calendar says</span>
+<h1 class="text-4xl font-extrabold text-[#111418] dark:text-white text-center leading-tight">It's a Girl!</h1>
+</div>
+<!-- Main Visual Image -->
+<div class="w-full aspect-[4/5] relative rounded-2xl overflow-hidden shadow-lg border border-[#e6e8eb] dark:border-[#3a3624] mb-6">
+<!-- Using a gradient overlay to ensure text readability if we were to put text over it, and to set the mood -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent z-10 opacity-60"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Illustration of a cute baby girl with pink flowers and soft lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6rBqfTASg_1D2jmpad3YDCqva5QCUxQnMYPxI24VQyWftHNYVrnrcHYH4Y9Je4NLvsncXjEbvDlz2hvALkw0qW41BgVOi5x-nKVtfb-bk054t-0fvxwirgsR8PA--n1EBMguPwoTJXyauHZZirXASQH6azRqtGUUrVB8x4Dyd6uxmiztDn-5Wpa8us97W8iLImOsSPD77aV8D9FnAxGUcq3D4NniewvqWkuhlPHtxdyZ7ghfzDoUTKjAgKQn6B9Nh9PkoYxyUu1I");'>
+</div>
+<!-- Floating Badge -->
+<div class="absolute bottom-4 right-4 z-20">
+<div class="flex items-center gap-2 bg-primary text-background-dark px-3 py-1.5 rounded-full shadow-md">
+<span class="material-symbols-outlined text-[20px]">female</span>
+<span class="text-xs font-bold">92% Match</span>
+</div>
+</div>
+</div>
+<!-- Disclaimer Card -->
+<div class="bg-white/50 dark:bg-[#2f2b18] backdrop-blur-sm rounded-xl p-5 border border-[#e6e8eb] dark:border-[#423d2a]">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5">info</span>
+<div class="flex flex-col gap-1">
+<h3 class="text-sm font-bold text-[#111418] dark:text-white">Disclaimer</h3>
+<p class="text-sm text-[#637588] dark:text-[#beafa8] leading-relaxed">
+                            Please note: This prediction is based on the traditional Chinese Lunar Calendar. It is for entertainment purposes only and is not medical advice.
+                        </p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar -->
+<div class="p-4 bg-background-light dark:bg-background-dark border-t border-[#e6e8eb] dark:border-[#2f2b18]">
+<button class="w-full flex items-center justify-center gap-2 h-12 bg-primary hover:bg-primary/90 active:scale-[0.98] transition-all rounded-lg text-background-dark font-bold text-base tracking-wide shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">refresh</span>
+<span>Try Again</span>
+</button>
+</div>
+</div>
+</body></html>
